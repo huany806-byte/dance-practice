@@ -1,5 +1,5 @@
 // Replace this with your Render WebSocket URL before publishing.
-const SERVER='wss://YOUR-SERVICE.onrender.com';
+const SERVER='wss://dance-practice-eat9.onrender.com';
 const params=new URLSearchParams(location.search);let room=params.get('room');if(!room){room=crypto.randomUUID().slice(0,8);params.set('room',room);history.replaceState(null,'','?'+params)}
 const $=id=>document.getElementById(id);$('room').textContent='ROOM '+room;$('invite').onclick=async()=>{try{await navigator.clipboard.writeText(location.href);$('invite').textContent='Copied!'}catch{prompt('Share this link',location.href)}};
 let id,state,ws;const symbols={ArrowLeft:'←',ArrowUp:'↑',ArrowDown:'↓',ArrowRight:'→'};const keys=[...document.querySelectorAll('[data-key]')];function send(m){if(ws?.readyState===1)ws.send(JSON.stringify(m))}function press(key){if(state?.phase==='playing'&&!state.players.find(p=>p.id===id)?.key)send({type:'key',key,round:state.round})}keys.forEach(b=>b.onclick=()=>press(b.dataset.key));document.addEventListener('keydown',e=>{if(symbols[e.key]){e.preventDefault();if(!e.repeat)press(e.key)}});$('ready').onclick=()=>send({type:'ready'});$('restart').onclick=()=>send({type:'restart'});
