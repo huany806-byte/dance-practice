@@ -3,3 +3,6 @@ A two-player cooperative rhythm game inspired by a dance performance. Each playe
 
 ## Resources and AI disclosure
 ChatGPT assisted with HTML/CSS/JavaScript, Node.js/WebSocket implementation, visual design, portrait edits and beatmap generation. Example prompts: “Make a two-player rhythm game with different arrow charts and hold notes,” “Use a dark angel and devil theme without slogans,” and “Analyze the music beats and create two charts.” Librosa (https://librosa.org/) detected beats from the supplied recording; FFmpeg (https://ffmpeg.org/) compressed the video. Fonts: Google Fonts (Cinzel Decorative, Orbitron, Rajdhani). Video reference: https://www.bilibili.com/video/BV1h1kcBfEuJ/ (TF Family 2026 New Year concert, DAY2). Portraits and recording supplied by the student; confirm permission before public redistribution. Automatic beat detection is approximate. Network latency and browser autoplay can affect timing.
+
+### Classroom demo update
+60-second excerpt starting at 50 seconds; identical simplified charts for both players. AI assistance: analyzed the uploaded MP4 audio using spectral onset and periodicity analysis, revised room-code matching and video-clock rendering. Prompt: simplify both charts, align arrows with music, shorten the demonstration, and replace link matching with six-digit room codes.
