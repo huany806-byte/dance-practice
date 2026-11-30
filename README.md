@@ -1,10 +1,5 @@
 # Dance Practice
-A two-player collaborative dance game inspired by a duet dance practice video. Players join a shared room, follow timed arrow prompts, and earn a shared score when both respond correctly. A Node.js server using the ws WebSocket library synchronizes the game and limits rooms to two players.
+A two-player cooperative rhythm game inspired by a dance performance. Each player follows a different chart over the same video. The Node.js WebSocket server manages two-person rooms, readiness, synchronized start times, note judgments and a shared score out of 1000. The front end is hosted on GitHub Pages and the server on Render. Run `npm install` and `npm start` on the server. Both players use the same room link and arrow keys; hold long notes until their tails reach the target.
 
-## Setup
-Deploy this repository as a Render Web Service using `npm install` and `npm start`. Replace `SERVER` in script.js with the Render service's `wss://` URL. Enable GitHub Pages from the main branch root. Share the room link with a second player.
-
-For local testing, run `npm install` and `npm start`, then serve the frontend separately (for example `python3 -m http.server 8000`) and open http://localhost:8000 in two tabs using the same room URL.
-
-## Resources
-ChatGPT was used to brainstorm the concept, generate the HTML/CSS/JavaScript and Node.js WebSocket implementation, and explain deployment. Example prompt: “Help me make a two-player dance game where both players press the correct arrow keys within a limited time.” Gameplay references: Friday Night Funkin' and Dance Dance Revolution. Character names are used in a fan-inspired game; no affiliation is implied.
+## Resources and AI disclosure
+ChatGPT assisted with HTML/CSS/JavaScript, Node.js/WebSocket implementation, visual design, portrait edits and beatmap generation. Example prompts: “Make a two-player rhythm game with different arrow charts and hold notes,” “Use a dark angel and devil theme without slogans,” and “Analyze the music beats and create two charts.” Librosa (https://librosa.org/) detected beats from the supplied recording; FFmpeg (https://ffmpeg.org/) compressed the video. Fonts: Google Fonts (Cinzel Decorative, Orbitron, Rajdhani). Video reference: https://www.bilibili.com/video/BV1h1kcBfEuJ/ (TF Family 2026 New Year concert, DAY2). Portraits and recording supplied by the student; confirm permission before public redistribution. Automatic beat detection is approximate. Network latency and browser autoplay can affect timing.
